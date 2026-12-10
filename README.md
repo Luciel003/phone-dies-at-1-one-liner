@@ -6,7 +6,11 @@
 
 One funny line about the moment a phone hits 1% and dies, for make.fun's "Phone Dies at 1%" one-line joke contest.
 
-The line: the emergency you were saving that last percent for turns out to be the phone dying itself.
+The line:
+
+> My phone died at 1%. I'd been saving that 1% for an emergency. This was the emergency.
+
+The turn: the emergency you were saving that last percent for turns out to be the phone dying itself.
 
 ## Run it
 
